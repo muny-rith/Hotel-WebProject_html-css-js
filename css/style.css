@@ -27,10 +27,10 @@ a {
     padding: 0;
 }
 
-html {
+/* html {
     scrollbar-gutter: stable;
-    /* reserves scrollbar space even when not scrolling */
-}
+
+} */
 
 body {
     /* width: 100%; */
@@ -39,9 +39,11 @@ body {
     flex-direction: column;
     overflow-x: hidden;
     align-items: center;
-
     background-color: var(--fifth-color);
 }
+
+
+
 
 .button-primary {
     color: white;
@@ -165,6 +167,10 @@ body {
     padding: 20px 10px 20px 10px;
     width: 100%;
 }
+
+
+
+
 
 .style-input {
     width: 100%;
